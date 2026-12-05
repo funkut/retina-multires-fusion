@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Learned per-pixel fusion of two resolutions for retinal vessel segmentation"
+authors:
+  - family-names: "Kutlu Onay"
+    given-names: "Funda"
+    orcid: "https://orcid.org/0000-0002-8531-4054"
+    affiliation: "Amasya University"
+repository-code: "https://github.com/funkut/retina-multires-fusion"
+license: MIT
+preferred-citation:
+  type: article
+  title: "A Learned Per-Pixel Weight for Fusing Two Resolutions in Retinal Vessel Segmentation: Effects on Overlap, Connectivity and Thin Vessels across Backbones"
+  authors:
+    - family-names: "Kutlu Onay"
+      given-names: "Funda"
+  journal: "Computerized Medical Imaging and Graphics"
+  year: 2026
+  notes: "Submitted"

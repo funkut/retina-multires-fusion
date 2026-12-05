@@ -1,0 +1,10 @@
+# Python 3.11. Install PyTorch separately (see README), e.g. torch==2.5.1 with CUDA 12.1.
+numpy>=2.0
+scipy>=1.13
+scikit-image>=0.24
+pillow>=10.0
+matplotlib>=3.8
+pandas>=2.2
+nbformat>=5.9
+nbclient>=0.10
+ipykernel>=6.29
